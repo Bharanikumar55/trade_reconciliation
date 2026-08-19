@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+trades.db
+reports/*.csv
+reports/*.json
+logs/*.log
+.pytest_cache/
+.env
